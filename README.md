@@ -1,5 +1,8 @@
 # RiderOS
 
+> [!NOTE]
+> Native Swift apps for macOS, iOS and iPadOS are in development.
+
 The sport bike ownership suite for macOS. Plan mods, track maintenance, log costs and keep your specs straight across 42 sport bikes. It works fully offline, and everything stays on your Mac.
 
 ## Install
