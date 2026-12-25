@@ -25,7 +25,7 @@ RiderOS keeps your mods, service, specs and costs in one place, so you know what
 | **Mac** | Get the `.dmg` from [Releases](https://github.com/optimistic-eso/rideros-releases/releases/latest) and drag RiderOS into Applications |
 | **Windows** | Get the `-setup.exe` from [Releases](https://github.com/optimistic-eso/rideros-releases/releases/latest) and run it |
 | **Android** | Get the `.apk` from [Releases](https://github.com/optimistic-eso/rideros-releases/releases/latest) and open it on your phone |
-| **iPhone and iPad** | Open [rideros.pages.dev](https://rideros.pages.dev) in Safari, then Share > Add to Home Screen |
+| **iPhone and iPad** | Open [rideros-app.pages.dev](https://rideros-app.pages.dev) in Safari, then Share > Add to Home Screen |
 
 Not sure which one? The [download page](https://rideros.pages.dev/download) picks it for you.
 
@@ -43,7 +43,7 @@ curl -fsSL https://raw.githubusercontent.com/optimistic-eso/rideros-releases/mai
 RiderOS is a free project. It isn't notarized by Apple or code-signed for Windows, so you may see a warning the first time.
 
 - **Mac:** open System Settings > Privacy & Security and click **Open Anyway**. If macOS says the app is damaged, it isn't. Run this once: `xattr -dr com.apple.quarantine /Applications/RiderOS.app`
-- **Windows:** click **More info**, then **Run anyway**. On some newer Windows 11 PCs, Smart App Control blocks it completely. Use [the website](https://rideros.pages.dev) there instead.
+- **Windows:** click **More info**, then **Run anyway**. On some newer Windows 11 PCs, Smart App Control blocks it completely. Use [RiderOS in your browser](https://rideros-app.pages.dev) there instead.
 
 </details>
 
